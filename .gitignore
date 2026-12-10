@@ -1,0 +1,25 @@
+# Virtual environments & caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Datasets, labels, checkpoints, and outputs (never commit raw data or weights)
+data/
+work/
+*.csv
+*.npy
+*.npz
+*.pkl
+*.parquet
+*.pt
+*.pth
+*.zip
+*.jpg
+*.jpeg
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
